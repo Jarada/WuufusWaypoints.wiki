@@ -1,0 +1,3 @@
+Wuufu's Waypoints is a port of [Maren's Waypoints](https://github.com/Marenwynn/MarensWaypoints), a portal management system which aims to unify what is normally separate plugins for portals, homes/warps, and spawns under an intuitive self-linking menu not unlike the waypoint system in Diablo 2. Focus is on providing players fun and easy ways to navigate the server's maps without ruining the Minecraft adventuring experience through instant gratification.
+
+This project is relicensed under the [GNU General Public License version 3](https://dev.bukkit.org/project/82007/license).
