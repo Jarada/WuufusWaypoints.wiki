@@ -8,9 +8,9 @@ Once clicking on a destination, the player will be frozen in place and cannot pi
 
 Home waypoints are player-defined locations that will show up in the waypoint directory. A player can have up to a configurable limit of home waypoints (three by default); creating any new waypoints beyond this limit will overwrite the oldest entry.
 
-To add a home waypoint, simply right-click with a clock renamed to the desired waypoint name while sneaking. It will be created where the player is standing (and with their facing), consuming the clock in the process.
+To add a home waypoint, simply right-click with a clock renamed to the desired waypoint name while sneaking. It will be created where the player is standing (and with their facing), consuming the clock in the process. A player can move their waypoint to a different location by repeating the process with an identically named clock in the new location.
 
-A player can then manage that Waypoint using various items by right-clicking on the block the waypoint was created over while sneaking. If the item is a Written Book, its contents (up to the WP_DESC_MAX_LENGTH, which is configurable in config.yml) will become the waypoint's description in the directory. If the item is a named compass, the waypoint will be renamed to the compasses name, consuming the compass. To change the waypoint's icon in the directory, a player can use any unnamed item, and the item in the player's hand will be consumed, becoming the waypoint's new icon.
+A player can also manage their home waypoints using various items by right-clicking on the block the waypoint was created over while sneaking. If the item is a Written Book, its contents (up to the WP_DESC_MAX_LENGTH, which is configurable in config.yml) will become the waypoint's description in the directory. If the item is a named compass, the waypoint will be renamed to the compasses name, consuming the compass. To change the waypoint's icon in the directory, a player can use any unnamed item, and the item in the player's hand will be consumed, becoming the waypoint's new icon.
 
 To remove a Waypoint, a Player can left-click on the block the waypoint was created over with an unnamed compass while sneaking. This will clear the Waypoint from the system.
 
