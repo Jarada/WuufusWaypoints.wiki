@@ -18,9 +18,9 @@ To remove a Waypoint, a Player can left-click on the block the waypoint was crea
 
 Discovery mode allows a waypoint to be discovered by players who walk over its location. Discovered waypoints can be accessed without the access permission. This mode is disabled by default. "/wp discover" will cycle through three discovery modes for the selected waypoint:
 
-Server-wide will allow discovered waypoints to show up globally
-World-specific only allows discovered waypoint to show in its own world
-Disabled disables discovery mode
+* Server-wide will allow discovered waypoints to show up globally
+* World-specific only allows discovered waypoint to show in its own world
+* Disabled disables discovery mode
 
 ## Waypoint Beacons
 ![Waypoint Beacon](https://proxy.spigotmc.org/0f1b25b1cadec16e0cc7075171aa9c5ca0b8294f?url=https%3A%2F%2Fwuufu.co.uk%2Fwaypoints%2Fwaypoint_beacon.png)
