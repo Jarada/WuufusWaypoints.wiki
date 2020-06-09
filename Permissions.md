@@ -30,7 +30,7 @@ wp.reload | Grants access to reload the plugin
 wp.access.* | Grants access to all waypoints
 * wp.access.bed
 * wp.access.spawn
-* wp.access.<name> | Grants access to waypoint specified in <name>. _For access permissions, strip case and color, and replace spaces with underscores. Example: A waypoint titled "&6The Nether" would have an access permission of "wp.access.the_nether"_
+* wp.access.[name] | Grants access to waypoint specified in [name]. _For access permissions, strip case and color, and replace spaces with underscores. Example: A waypoint titled "&6The Nether" would have an access permission of "wp.access.the_nether"_
 
 wp.access.bed | Allows player to teleport to bed location (one-way trip)
 
