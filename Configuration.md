@@ -20,7 +20,7 @@ Waypoints:
   # Whether the plugin should handle respawning
   HANDLE_RESPAWNING: true
 
-  # How the plugin should handle respawns, can be home (nearest home waypoint), bed (at a player's bed),
+  # How the plugin should handle respawns; can be home (nearest home waypoint), bed (at a player's bed),
   # spawn (at the world's spawn point), or city (at the spawn point of the city world set in config)
   SPAWN_MODE: home
 
