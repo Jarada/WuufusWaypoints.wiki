@@ -1,0 +1,36 @@
+## config.yml
+```
+Waypoints:
+  # Max number of home waypoints; must be 1 or more. To disable home waypoints, don't give players permission `wp.player`
+  MAX_HOME_WAYPOINTS: 3
+
+  # Max Length for Waypoint Names
+  WP_NAME_MAX_LENGTH: 18
+
+  # Max Length for Waypoint Descriptions
+  WP_DESC_MAX_LENGTH: 100
+
+  # Whether or not players can craft and use Waypoint Beacons
+  ENABLE_BEACON: true
+
+  # Whether players with permission `wp.beacon.unlimited` keep a beacon permanently in their inventory
+  # When true, players with permanent beacons cannot craft beacons and always have a beacon in their inventory
+  BEACON_UNLIMITED_PERMANENT: false
+
+  # Whether the plugin should handle respawning
+  HANDLE_RESPAWNING: true
+
+  # How the plugin should handle respawns, can be home (nearest home waypoint), bed (at a player's bed),
+  # spawn (at the world's spawn point), or city (at the spawn point of the city world set in config)
+  SPAWN_MODE: home
+
+  # The world name to spawn a player to if Spawn Mode is set to city
+  CITY_WORLD_NAME: world
+
+  # Whether bed is included as a possible respawn point if Spawn Mode is set to home
+  RESPAWN_INCLUDE_BED_IN_HOME_WAYPOINT_LIST: false
+```
+
+### Messages
+
+Underneath the base config in config.yml there is a Messages section not shown here. Every bit of static text this plugin has is stored there for easy translation or to give a unique spin on your server.
