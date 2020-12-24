@@ -1,5 +1,3 @@
-# Categories
-
 Categories are a new feature added to version 2.2.0 of the Waypoints plugin. They allow you to group Server Waypoints together into their own separate menu and work off the same premise for modification as when you normally setup Waypoints.
 
 Those with permission `wp.*`, `wp.admin` or `wp.category.*` have access to all the commands listed below.
