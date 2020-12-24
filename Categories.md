@@ -10,12 +10,6 @@ To create a category, select a Server Waypoint and use the command: `\wp catset 
 
 You can then use this command combo identically on other Waypoints to set their categories to be the same.
 
-## Unsetting a Category
-
-**Permission:** `wp.category.unset`
-
-If you miscategorise a Waypoint, use the `\wp catunset` command on a selected Waypoint with the incorrect category to remove it from that category.
-
 ## Renaming a Category
 
 **Permission:** `wp.category.rename`
@@ -43,3 +37,15 @@ For example, if you had the following categories:
 3. Town```
 
 You can see that Region should be above City, even though alphabetically they are correct. So either select a Region Waypoint and use `\wp catorder 1`, or select a City Waypoint and use `\wp catorder 2`.
+
+## Unsetting a Category
+
+**Permission:** `wp.category.unset`
+
+If you miscategorise a Waypoint, use the `\wp catunset` command on a selected Waypoint with the incorrect category to remove it from that category.
+
+## Removing a Category
+
+**Permission:** `wp.category.remove`
+
+Finally, if you wish to remove/delete a Category from all Waypoints at once, select a Server Waypoint in the category you want to use and use the command `\wp catremove`.
