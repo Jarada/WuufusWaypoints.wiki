@@ -32,9 +32,9 @@ Then, select a Server Waypoint in the category you want to use and use the comma
 
 For example, if you had the following categories:
 
-```1. City
-2. Region
-3. Town```
+>1. City
+>2. Region
+>3. Town
 
 You can see that Region should be above City, even though alphabetically they are correct. So either select a Region Waypoint and use `\wp catorder 1`, or select a City Waypoint and use `\wp catorder 2`.
 
