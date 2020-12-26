@@ -10,6 +10,9 @@ Waypoints:
   # Max Length for Waypoint Descriptions
   WP_DESC_MAX_LENGTH: 100
 
+  # The size of the waypoint menu, can be; compact, small, medium, large, max, resize
+  MENU_SIZE: compact
+
   # Whether or not players can craft and use Waypoint Beacons
   ENABLE_BEACON: true
 
@@ -29,6 +32,9 @@ Waypoints:
 
   # Whether bed is included as a possible respawn point if Spawn Mode is set to home
   RESPAWN_INCLUDE_BED_IN_HOME_WAYPOINT_LIST: false
+
+  # Whether to show discoverable waypoints in the menu, complete with assigned hint
+  SHOW_DISCOVERABLE_WAYPOINTS: false
 ```
 
 ### Messages
