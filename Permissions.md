@@ -13,7 +13,9 @@ Permissions listed under each permission are the children of that permission.
 `wp.admin` | Grants all commands except reload; allows player to select server-defined waypoints
 * `wp.bypass`
 * `wp.add`
+* `wp.category.*`
 * `wp.desc`
+* `wp.hint`
 * `wp.icon`
 * `wp.move`
 * `wp.remove`
@@ -47,6 +49,15 @@ Permissions listed under each permission are the children of that permission.
 
 `wp.beacon.unlimited` | Prevents beacon from being consumed upon use
 
+`wp.category.*` | Grants all category permissions
+* `wp.category.icon`
+* `wp.category.list`
+* `wp.category.order`
+* `wp.category.remove`
+* `wp.category.rename`
+* `wp.category.set`
+* `wp.category.unset`
+
 `wp.respawn` | Allows players to use Waypoint Beacons to set their respawn point to home waypoints
 
 `wp.bypass` | Allows player to teleport to disabled waypoints
@@ -54,6 +65,8 @@ Permissions listed under each permission are the children of that permission.
 `wp.add` | Allows for the creation of server waypoints
 
 `wp.desc` | Allows for adding descriptions to selected waypoints using commands
+
+`wp.hint` | Allows for adding hints, shown for discoverable waypoints, to selected server-defined waypoints using commands
 
 `wp.icon` | Allows for setting icons of selected waypoints using commands
 
