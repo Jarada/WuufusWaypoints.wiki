@@ -35,7 +35,21 @@ Waypoints:
 
   # Whether to show discoverable waypoints in the menu, complete with assigned hint
   SHOW_DISCOVERABLE_WAYPOINTS: false
+
+  # The effect to be assigned to warp travel, described below
+  WARP_EFFECT: thunder
 ```
+
+### Warp Effect
+
+Available options include:
+
+* `blaze` fire based transportation magic
+* `bubble` quiet bubbling effect
+* `ender` use the power of endermen
+* `nether` ghastly travelling magic
+* `quiet` when silence is due
+* `thunder` by the power of the god of thunder
 
 ### Messages
 
