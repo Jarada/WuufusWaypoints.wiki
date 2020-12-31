@@ -16,13 +16,14 @@ Waypoints:
   # Whether or not players can craft and use Waypoint Beacons
   ENABLE_BEACON: true
 
-  # Whether players with permission `wp.beacon.unlimited` keep a beacon permanently in their inventory
-  # When true, players with permanent beacons cannot craft beacons and always have a beacon in their inventory
+  # Whether players with permission `wp.beacon.unlimited` keep a beacon permanently in their 
+  # inventory. When true, players will be given a beacon on join or respawn, cannot craft beacons 
+  # and will always have a beacon in their inventory.
   BEACON_UNLIMITED_PERMANENT: false
 
   # The preferred inventory slot the plugin gifts the beacon into, if empty (otherwise, first empty 
-  # slot is used instead). 0 = disabled, 1-9 = hotbar slots (left to right), 10-36 = inventory slots 
-  # (left to right, top to bottom, as if reading a book)
+  # slot is used instead). 0 = first empty, 1-9 = hotbar slots (left to right), 10-36 = inventory 
+  # slots (left to right, top to bottom, as if reading a book)
   BEACON_UNLIMITED_PERMANENT_SLOT: 0
 
   # Whether the plugin should handle respawning
