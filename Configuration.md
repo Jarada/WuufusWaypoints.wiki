@@ -1,7 +1,8 @@
 ## config.yml
 ```
 Waypoints:
-  # Max number of home waypoints; must be 1 or more. To disable home waypoints, don't give players permission `wp.player`
+  # Max number of home waypoints; must be 1 or more. To disable home waypoints, don't 
+  # give players permission `wp.player`
   MAX_HOME_WAYPOINTS: 3
 
   # Max Length for Waypoint Names
