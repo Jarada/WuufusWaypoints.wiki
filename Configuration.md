@@ -27,7 +27,7 @@ Waypoints:
   # slots (left to right, top to bottom, as if reading a book)
   BEACON_UNLIMITED_PERMANENT_SLOT: 0
 
-  # If BEACON_UNLIMITED_PERMANENT is true, and a beacon is set in BEACON_UNLIMITED_PERMANENT_SLOT to be 
+  # If beacon_unlimited_permanent is true, and a beacon is set in beacon_unlimited_permanent_slot to be 
   # given in a hotbar slot (1-9), then setting this flag to true will make it become immovable. Players
   # can then only move it into and out of the offhand slot. This keeps the beacon in the hotbar.
   BEACON_UNLIMITED_PERMANENT_IMMOVABLE: false
