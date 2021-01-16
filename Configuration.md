@@ -27,6 +27,14 @@ Waypoints:
   # slots (left to right, top to bottom, as if reading a book)
   BEACON_UNLIMITED_PERMANENT_SLOT: 0
 
+  # If BEACON_UNLIMITED_PERMANENT is true, and a beacon is set in BEACON_UNLIMITED_PERMANENT_SLOT to be 
+  # given in a hotbar slot (1-9), then setting this flag to true will make it become immovable. Players
+  # can then only move it into and out of the offhand slot. This keeps the beacon in the hotbar.
+  BEACON_UNLIMITED_PERMANENT_IMMOVABLE: false
+  
+  # A whitelist of designated worlds to give a permanent beacon. If empty, it defaults to all worlds.
+  BEACON_UNLIMITED_PERMANENT_WORLDS: []
+  
   # Whether the plugin should handle respawning
   HANDLE_RESPAWNING: true
 
@@ -42,6 +50,9 @@ Waypoints:
 
   # Whether to show discoverable waypoints in the menu, complete with assigned hint
   SHOW_DISCOVERABLE_WAYPOINTS: false
+
+  # The icon to represent discoverable waypoints as in the menu
+  SHOW_DISCOVERABLE_WAYPOINTS_ICON: LIGHT_GRAY_STAINED_GLASS_PANE
 
   # The effect to be assigned to warp travel, described below
   WARP_EFFECT: thunder
