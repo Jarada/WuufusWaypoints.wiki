@@ -51,7 +51,7 @@ Waypoints:
   # Whether to show discoverable waypoints in the menu, complete with assigned hint
   SHOW_DISCOVERABLE_WAYPOINTS: false
 
-  # The icon to represent discoverable waypoints as in the menu
+  # The icon to represent discoverable waypoints when shown in the menu
   SHOW_DISCOVERABLE_WAYPOINTS_ICON: LIGHT_GRAY_STAINED_GLASS_PANE
 
   # The effect to be assigned to warp travel, described below
