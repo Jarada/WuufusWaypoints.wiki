@@ -53,6 +53,9 @@ Waypoints:
 
   # The icon to represent discoverable waypoints when shown in the menu
   SHOW_DISCOVERABLE_WAYPOINTS_ICON: LIGHT_GRAY_STAINED_GLASS_PANE
+  
+  # Whether accessing the Waypoint menu at a world's spawn point requires permission wp.access.spawn
+  MENU_AT_SPAWN_REQUIRES_ACCESS: false
 
   # The effect to be assigned to warp travel, described below
   WARP_EFFECT: thunder
