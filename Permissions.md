@@ -1,3 +1,7 @@
+## New to Permissions?
+
+If you're new to permissions and have no idea what they are, check out the [Permissions Setup](https://github.com/Jarada/WuufusWaypoints/wiki/Permissions-Setup) guide.
+
 ## Permissions
 
 Permissions listed under each permission are the children of that permission.
