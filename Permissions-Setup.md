@@ -1,4 +1,4 @@
-# Easy Guide to Permissions
+## Easy Guide to Permissions
 
 If you haven't had to deal with permissions before, it can be a little daunting trying to figure things out. This guide is to help you setup Waypoints alongside the popular permissions plugin LuckPerms.
 
@@ -20,9 +20,9 @@ lp user <your username> permission set luckperms.* true
 
 What we're doing here is asking LuckPerms to grant your user the permission `luckperms.*`, giving you full access to manage LuckPerms permissioning from inside Minecraft. Doing this inside Minecraft has the added benefit of autocomplete as we run our commands.
 
-## Step 4 - Setup For Users
+## Step 4 - Setup For Players
 
-Now you can setup users for the plugin. To do this, find the permissions you want to give players and add these to the `default` group. The `default` group is inherited by all users, so you won't have to do any additional setup.
+Now you can setup players for the plugin. To do this, find the permissions you want to give players and add these to the `default` group. The `default` group is inherited by all users, so you won't have to do any additional setup.
 
 If you would like a very basic setup, you can use:
 
@@ -32,7 +32,7 @@ lp group default permission set wp.access.* true
 lp group default permission set wp.beacon.* true
 ```
 
-## Step 5 - Setup For Admin
+## Step 5 - Setup For Admin (optional)
 
 If you have administrator users (or perhaps just for yourself), you can setup an `admin` group and assign this group elevated permissions.
 
