@@ -40,7 +40,7 @@ Permissions listed under each permission are the children of that permission.
 
 `wp.access.bed` | Allows player to teleport to bed location (one-way trip)
 
-`wp.access.spawn` | Allows player to teleport to current world's spawn from any waypoint. Spawn waypoint is accessible whether or not player has this permission
+`wp.access.spawn` | Allows player to teleport to current world's spawn from any waypoint. Spawn waypoint is accessible whether or not player has this permission unless config option `MENU_AT_SPAWN_REQUIRES_ACCESS` is set to true.
 
 `wp.beacon.*` | Grants all beacon permissions
 * `wp.beacon.use`
