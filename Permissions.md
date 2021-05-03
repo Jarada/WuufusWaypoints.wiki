@@ -15,7 +15,7 @@ Permissions listed under each permission are the children of that permission.
 * `wp.respawn`
 * `wp.spawn.beacon`
 
-`wp.admin` | Grants all commands except reload; allows player to select server-defined waypoints
+`wp.admin` | Grants all commands except reload and beacon spawning; allows player to select server-defined waypoints
 * `wp.bypass`
 * `wp.add`
 * `wp.category.*`
