@@ -13,6 +13,7 @@ Permissions listed under each permission are the children of that permission.
 * `wp.access.*`
 * `wp.beacon.*`
 * `wp.respawn`
+* `wp.spawn.beacon`
 
 `wp.admin` | Grants all commands except reload; allows player to select server-defined waypoints
 * `wp.bypass`
@@ -22,6 +23,7 @@ Permissions listed under each permission are the children of that permission.
 * `wp.hint`
 * `wp.icon`
 * `wp.move`
+* `wp.open`
 * `wp.remove`
 * `wp.rename`
 * `wp.select.*`
@@ -76,6 +78,8 @@ Permissions listed under each permission are the children of that permission.
 
 `wp.move` | Allows for moving selected waypoints using commands
 
+`wp.open` | Allows for access to open waypoint directory using commands
+
 `wp.remove` | Allows for removing selected waypoints using commands
 
 `wp.rename` | Allows for renaming selected waypoints using commands
@@ -87,6 +91,8 @@ Permissions listed under each permission are the children of that permission.
 `wp.select.beacon` | Allows for selecting waypoints using a Waypoint Beacon
 
 `wp.select.command` | Allows for selecting waypoints using commands
+
+`wp.spawn.beacon` | Allows for spawning Waypoint Beacon using commands
 
 `wp.toggle` | Allows for enabling/disabling waypoints using commands
 
